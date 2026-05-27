@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #CEDDD8;
+}
+
+header {
+    width: 960px;
+    border-bottom: 4px solid #441f05;
+    margin: 5px auto;
+    text-align: center;
+}
+
+#titulos {
+    width: 70%;
+    margin-top: 20px;
+    /*border: 1px solid black;*/
+}
+
+#escudo {
+    width: 25%;
+}
+
+#titulos, #escudo {
+    display: inline-block;
+    vertical-align: top;
+}
+
+#t1 {
+    font: bold 40px Arial;
+    color: orange;
+}
+
+#t2 {
+    font: 36px Comic Sans MS;
+}
+
+/*Aqui empieza el Section*/
+
+section {
+    width: 960px;
+    border-bottom: 4px solid #441F05;
+    margin: 5px auto;
+    text-align: center;
+}
+
+#p1 {
+    font: 20px Verdana;
+}
+
+#info {
+    /*border: 2px solid red;*/
+    margin: 25px 0;
+}
+
+#bandera {
+    width: 20%;
+}
+
+#p2 {
+    width: 45%;
+    font: 20px Verdana;   
+}
+
+#colegio {
+    width: 25%;
+}
+
+#bandera, #p2, #colegio {
+    display: inline-block;
+    vertical-align: top;
+}
+
+/*Aqui empieza el footer*/
+
+footer {
+    width: 960px;
+    margin: 5px auto;
+    text-align: center;
+    /*background: azure;*/
+}
+
+#p3 {
+    font: 30px Monotype Corsiva;
+    color: blue;
+}
+
+
+
